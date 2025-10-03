@@ -1,0 +1,11 @@
+{
+  "name": "my-node-learning",
+  "version": "1.0.0",
+  "description": "This is for learning purpose of mine.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Pulkit Dhaka",
+  "license": "ISC"
+}
