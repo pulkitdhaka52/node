@@ -44,10 +44,11 @@ console.log(find1)
 console.log(filter1, "filter1filter1filter1")
 
 
-Array.prototype.myReduce = function (cb, acc){
-    let temp = acc;
+Array.prototype.myReduce = function (cb, initial){
+    let acc = initial;
     for(let i=0; i<this.length; i++){
-        temp = temp ? cb(temp, this[i], i, this) : this[i];
+        
+        acc =  cb(acc, this[i],i,this)
     }
     return temp;
 }
